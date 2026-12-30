@@ -24,6 +24,11 @@ Advent.calcAdvent4 = (format, day, year) => {
     }
   }
 
+  // the 4th Advent is always between December 18th and 24th
+  if (day <= 18) {
+    throw new RangeError('invalid year or format');
+  }
+
   return Advent.calcAdvent4(format, day - 1, year);
 };
 
